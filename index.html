@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Белый — панель управления</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Белый" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="app">
+        <header class="app-header">
+            <div class="app-title">белый — панель управления</div>
+        </header>
+
+        <main class="app-main">
+            <section class="chat-section">
+                <div id="chat"></div>
+                <div class="chat-input-row">
+                    <input id="textInput" type="text" placeholder="сообщение боту..." />
+                    <button id="sendBtn">отправить</button>
+                </div>
+            </section>
+
+            <section class="controls-section">
+                <h2>obs</h2>
+                <div class="buttons-grid">
+                    <button data-cmd="obs_start">⏺ начать запись</button>
+                    <button data-cmd="obs_stop">⏹ остановить запись</button>
+                    <button data-cmd="obs_send_last">📤 отправить последнюю запись</button>
+                    <button data-cmd="obs_next_scene">🎬 переключить сцену</button>
+                    <button data-cmd="obs_restart_stream">📡 перезапустить трансляцию</button>
+                </div>
+
+                <h2>ptz камера</h2>
+                <div class="buttons-grid">
+                    <button data-cmd="ptz_home">🏠 домой</button>
+                    <button data-cmd="ptz_stop">🛑 стоп</button>
+                    <button data-cmd="ptz_scene_1">🎬 сцена 1</button>
+                    <button data-cmd="ptz_scene_2">🎬 сцена 2</button>
+                    <button data-cmd="ptz_scene_3">🎬 сцена 3</button>
+                    <button data-cmd="ptz_preset_1">📍 пресет 1</button>
+                    <button data-cmd="ptz_preset_2">📍 пресет 2</button>
+                </div>
+
+                <h2>быстрые команды</h2>
+                <div class="buttons-grid">
+                    <button data-text="спектакли">афиша спектаклей</button>
+                    <button data-text="какая линза на алые паруса">линза «алые паруса»</button>
+                    <button data-text="переключи сцену">переключи сцену (фраза)</button>
+                    <button data-text="начни запись">начни запись (фраза)</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
